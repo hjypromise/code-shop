@@ -32,3 +32,5 @@ __pycache__/
 
 # Generated or bulky data files that are not part of the app source
 *.xlsx
+phonon_course_paper.docx
+phonon_course_paper.md
