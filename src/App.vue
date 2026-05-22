@@ -193,7 +193,7 @@ onMounted(setupRevealAnimation);
     <header class="hero reveal">
       <div class="hero-copy">
         <p class="eyebrow">FOCUS MODE</p>
-        <h1>把今天要做的事，整理成一个真正会推动进度的列表。</h1>
+        <h1>今日清单</h1>
         <p class="hero-text">
           快速记录，清晰筛选，完成即刻反馈。这个页面会自动保存你的待办事项，
           让它在刷新之后也还稳稳地待在这里。
